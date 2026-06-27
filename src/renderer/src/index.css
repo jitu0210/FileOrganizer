@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=EB+Garamond:wght@400;500&family=Archivo:wght@400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink-900: #111111;
+  --ink-600: #4a4a4a;
+  --ink-500: #6e6e6e;
+  --ink-400: #9a9a9a;
+  --ink-200: #dcd9d2;
+  --ink-100: #eceae3;
+  --paper-50: #faf9f5;
+  --paper-0: #ffffff;
+  --paper-100: #f4f2ea;
+  --paper-200: #ece9df;
+  --cut: 1.5px dashed #111111;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { height: 100%; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  background: var(--paper-50);
+  color: var(--ink-900);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--paper-100); }
+::-webkit-scrollbar-thumb { background: #c4c4c4; }
+::-webkit-scrollbar-thumb:hover { background: var(--ink-500); }
+
+@layer utilities {
+  .cut { border: var(--cut); }
+  .cut-b { border-bottom: var(--cut); }
+  .cut-t { border-top: var(--cut); }
+}

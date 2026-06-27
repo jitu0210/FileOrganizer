@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+# React Client
+client/build/
+client/dist/
+
+# Node Server
+server/build/
+server/dist/
+server/out/
+
+# Electron Main Process
+dist/
+out/
+electron-app/dist/
+electron-app/out/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# TypeScript specific
+*.tsbuildinfo   
+
